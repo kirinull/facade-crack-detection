@@ -37,3 +37,6 @@ facade_crack_detection/
 - **Simulink**：仿真到现实的迁移成本高
 
 最终确定纯视觉识别路线：直接使用真实裂缝图像训练，避免仿真合成引入的分布偏移。
+
+> Last updated: 2026-06-23
+
