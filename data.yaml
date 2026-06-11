@@ -1,0 +1,13 @@
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 4
+names: ['Crack', 'Efflorescence', 'Spalling', 'Wire']
+
+roboflow:
+  workspace: yunisss-workspace
+  project: facade-condition-intelligence
+  version: 3
+  license: Private
+  url: https://app.roboflow.com/yunisss-workspace/facade-condition-intelligence/3
